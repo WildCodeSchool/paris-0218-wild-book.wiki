@@ -2,5 +2,5 @@ Alumni
 
 - lastName: String
 - firstName: String
-- birthDate: Number
+- birthDate: Date
 - campus: String
